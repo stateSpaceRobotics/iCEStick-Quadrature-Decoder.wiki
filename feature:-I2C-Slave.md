@@ -4,3 +4,4 @@ This feature branch implements an I2C Slave driver. This device is capable of re
 # References
 * [Simple (and less reliable) I2C Slave](http://www.fpga4fun.com/I2C.html)
 * [Full I2C Slave (much more reliable)](https://opencores.org/project,i2cslave)
+* [Another I2C Slave](https://dlbeer.co.nz/articles/i2c.html)
