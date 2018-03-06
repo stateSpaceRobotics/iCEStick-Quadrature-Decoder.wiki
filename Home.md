@@ -1,5 +1,8 @@
 Welcome to the iCEStick-Quadrater-Decoder wiki!
 
+# Usage
+See [Usage](https://github.com/stateSpaceRobotics/iCEStick-Quadrater-Decoder/wiki/usage).
+
 # Environment Setup
 To setup the environment follow the instructions [here](http://platformio.org/platformio-ide). Consult some of the links/documentation [here](https://github.com/platformio/platform-lattice_ice40) for guidance on setting up a project.
 
